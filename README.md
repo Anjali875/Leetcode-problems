@@ -50,6 +50,7 @@
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/Anjali875/Leetcode-problems/tree/master/1508-range-sum-of-sorted-subarray-sums) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Anjali875/Leetcode-problems/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Anjali875/Leetcode-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/Anjali875/Leetcode-problems/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Anjali875/Leetcode-problems/tree/master/2295-replace-elements-in-an-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Anjali875/Leetcode-problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Two Pointers
@@ -91,6 +92,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/Anjali875/Leetcode-problems/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Anjali875/Leetcode-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Anjali875/Leetcode-problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/Anjali875/Leetcode-problems/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2409-count-days-spent-together](https://github.com/Anjali875/Leetcode-problems/tree/master/2409-count-days-spent-together) |
 | [3498-reverse-degree-of-a-string](https://github.com/Anjali875/Leetcode-problems/tree/master/3498-reverse-degree-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Anjali875/Leetcode-problems/tree/master/3884-first-matching-character-from-both-ends) |
