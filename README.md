@@ -27,6 +27,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/Anjali875/Leetcode-problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Anjali875/Leetcode-problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Anjali875/Leetcode-problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [2104-sum-of-subarray-ranges](https://github.com/Anjali875/Leetcode-problems/tree/master/2104-sum-of-subarray-ranges) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -50,6 +51,7 @@
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/Anjali875/Leetcode-problems/tree/master/1508-range-sum-of-sorted-subarray-sums) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Anjali875/Leetcode-problems/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Anjali875/Leetcode-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/Anjali875/Leetcode-problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Anjali875/Leetcode-problems/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Anjali875/Leetcode-problems/tree/master/2295-replace-elements-in-an-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Anjali875/Leetcode-problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -170,4 +172,8 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Anjali875/Leetcode-problems/tree/master/0128-longest-consecutive-sequence) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Anjali875/Leetcode-problems/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
