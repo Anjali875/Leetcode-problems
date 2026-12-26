@@ -55,6 +55,7 @@
 | [2255-count-prefixes-of-a-given-string](https://github.com/Anjali875/Leetcode-problems/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Anjali875/Leetcode-problems/tree/master/2295-replace-elements-in-an-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Anjali875/Leetcode-problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3842-toggle-light-bulbs](https://github.com/Anjali875/Leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -84,6 +85,7 @@
 | [0347-top-k-frequent-elements](https://github.com/Anjali875/Leetcode-problems/tree/master/0347-top-k-frequent-elements) |
 | [2295-replace-elements-in-an-array](https://github.com/Anjali875/Leetcode-problems/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anjali875/Leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Anjali875/Leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -116,6 +118,7 @@
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/Anjali875/Leetcode-problems/tree/master/1508-range-sum-of-sorted-subarray-sums) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Anjali875/Leetcode-problems/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anjali875/Leetcode-problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Anjali875/Leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -136,6 +139,7 @@
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Anjali875/Leetcode-problems/tree/master/2295-replace-elements-in-an-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/Anjali875/Leetcode-problems/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/Anjali875/Leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
